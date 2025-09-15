@@ -1,0 +1,22 @@
+{
+  "naive_bayes": {
+    "cv_accuracy_mean": 0.9630428867008559,
+    "cv_accuracy_std": 0.004585667948929844,
+    "cv_precision_mean": 0.9980582524271846,
+    "cv_precision_std": 0.003883495145631066,
+    "cv_recall_mean": 0.7255838926174497,
+    "cv_recall_std": 0.032048969332814856,
+    "cv_f1_mean": 0.8399303043634969,
+    "cv_f1_std": 0.022570183602998433
+  },
+  "logistic_regression": {
+    "cv_accuracy_mean": 0.9686043909154585,
+    "cv_accuracy_std": 0.005866591189273848,
+    "cv_precision_mean": 0.9912417261101473,
+    "cv_precision_std": 0.0096099397587354,
+    "cv_recall_mean": 0.7723668903803131,
+    "cv_recall_std": 0.03945832454887403,
+    "cv_f1_mean": 0.867773862319716,
+    "cv_f1_std": 0.026637946191435488
+  }
+}
